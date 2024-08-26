@@ -45,7 +45,7 @@ ISTJ<br/>dhemd1111@gmail.com<br/><a href="https://github.com/daggi-01">github</a
 </td>
 <td align="center" width="250px"><img src="https://img.shields.io/badge/LEE:HEE:JAE-004EEB?style=for-the-badge&logo=waze&logoColor=white">
 <br/>
-<details><summary><strong>Project Assistant</strong></summary>
+<details><summary><strong>Scrum Master</strong></summary>
 ISTJ<br/>leeheejaelcode@gmail.com<br/><a href="https://github.com/leeheejaelcode">github</a></td>
 </details>
 <td align="center" width="250px"><img src="https://img.shields.io/badge/LEE:YE:RIN-9705EB?style=for-the-badge&logo=kuma&logoColor=white">
@@ -62,7 +62,7 @@ ISFJ<br/>lyerin0113@naver.com<br/><a href="https://github.com/2yerin">github.com
 <br/>
 <details>
 <summary>
-<strong>Scrum Master</strong>
+<strong>Project Assistant</strong>
 </summary>
 INFP<br/>woolen_h@kakao.com<br/><a href="https://github.com">github.com</a>
 </details>
