@@ -33,7 +33,7 @@
 <td align="center">
 <img src="https://cdn.discordapp.com/attachments/1276470820692295691/1277453175531507754/7ef8a1ceece149ab.jpg?ex=66cd387a&is=66cbe6fa&hm=5017756409f22046e51485c9ad9a9256ab9a8b2eb2cb4208d983c6ff77408b93&" alt="이예린 프로필">
 </td>
-<td align="center"><img src="" alt="오정호 프로필"></td>
+<td align="center"><img src="https://cdn.discordapp.com/attachments/1276470435701325876/1277570663472693309/8pby83ko.png?ex=66ce4ea6&is=66ccfd26&hm=dc884a8fb005f1e37e06d79dafaaec852f24d2673440855d1ff5372c2974e57b&" alt="오정호 프로필"></td>
 </tr>
 <tr>
 <td align="center" width="250px">
