@@ -23,52 +23,54 @@
 <hr />
 
 ### 🎇팀원 소개🎇
+
+---
+
 <table>
-<tr>
-<td align="center"><img src="" alt="최다경 프로필">
-</td>
-<td align="center">
-<img src="https://i.namu.wiki/i/zf8Hcjf3FTn1jMpWETutvZosc_7_LThW11s1ErhwTaEaAoVVgfmhX7BGzjR0hFQ3f-P2OKjH_J1fw04C_jOHuD3Yp4OYN9FA8fWUaZvNR1uNc6-gF9hfUiM79I2RNv0uAwNAmVgMB8r9i8LNa3CCrA.webp" alt="이희재 프로필">
-</td>
-<td align="center">
-<img src="https://cdn.discordapp.com/attachments/1276470820692295691/1277453175531507754/7ef8a1ceece149ab.jpg?ex=66cd387a&is=66cbe6fa&hm=5017756409f22046e51485c9ad9a9256ab9a8b2eb2cb4208d983c6ff77408b93&" alt="이예린 프로필">
-</td>
-<td align="center"><img src="https://cdn.discordapp.com/attachments/1276470435701325876/1277570663472693309/8pby83ko.png?ex=66ce4ea6&is=66ccfd26&hm=dc884a8fb005f1e37e06d79dafaaec852f24d2673440855d1ff5372c2974e57b&" alt="오정호 프로필"></td>
-</tr>
-<tr>
-<td align="center" width="250px">
-<img src="https://img.shields.io/badge/CHOI:DA:GYEONG-FA7118?style=for-the-badge&logo=bilibili&logoColor=white">
-<br/>
-<details><summary><strong>Project Leader</strong></summary>
-ISTJ<br/>dhemd1111@gmail.com<br/><a href="https://github.com/daggi-01">github</a></td>
-</details>
-</td>
-<td align="center" width="250px"><img src="https://img.shields.io/badge/LEE:HEE:JAE-004EEB?style=for-the-badge&logo=waze&logoColor=white">
-<br/>
-<details><summary><strong>Scrum Master</strong></summary>
-ISTJ<br/>leeheejaelcode@gmail.com<br/><a href="https://github.com/leeheejaelcode">github</a></td>
-</details>
-<td align="center" width="250px"><img src="https://img.shields.io/badge/LEE:YE:RIN-9705EB?style=for-the-badge&logo=kuma&logoColor=white">
-<br/>
-<details>
-<summary>
-<strong>Project Assistant</strong>
-</summary>
-ISFJ<br/>lyerin0113@naver.com<br/><a href="https://github.com/2yerin">github.com</a>
-</details>
-</td>
-<td align="center" width="250px">
-<img src="https://img.shields.io/badge/OH:JEONG:HO-F524A5?style=for-the-badge&logo=ethereum&logoColor=white">
-<br/>
-<details>
-<summary>
-<strong>Project Assistant</strong>
-</summary>
-INFP<br/>woolen_h@kakao.com<br/><a href="https://github.com">github.com</a>
-</details>
-</td>
-</tr>
+  <tr>
+    <!-- 최다경 -->
+    <td align="center">
+      <img src="https://i.namu.wiki/i/zf8Hcjf3FTn1jMpWETutvZosc_7_LThW11s1ErhwTaEaAoVVgfmhX7BGzjR0hFQ3f-P2OKjH_J1fw04C_jOHuD3Yp4OYN9FA8fWUaZvNR1uNc6-gF9hfUiM79I2RNv0uAwNAmVgMB8r9i8LNa3CCrA.webp" alt="최다경 프로필" width="100">
+      <br>
+      <strong>최다경</strong>
+      <br><strong>Project Leader</strong>
+      <br>ISTJ
+      <br>dhemd1111@gmail.com
+      <br><a href="https://github.com/daggi-01">GitHub</a>
+    </td>
+    <!-- 이희재 -->
+    <td align="center">
+      <img src="https://i.namu.wiki/i/zf8Hcjf3FTn1jMpWETutvZosc_7_LThW11s1ErhwTaEaAoVVgfmhX7BGzjR0hFQ3f-P2OKjH_J1fw04C_jOHuD3Yp4OYN9FA8fWUaZvNR1uNc6-gF9hfUiM79I2RNv0uAwNAmVgMB8r9i8LNa3CCrA.webp" alt="이희재 프로필" width="100">
+      <br>
+      <strong>이희재</strong>
+      <br><strong>Scrum Master</strong>
+      <br>ISTJ
+      <br>leeheejaelcode@gmail.com
+      <br><a href="https://github.com/leeheejaelcode">GitHub</a>
+    </td>
+    <!-- 이예린 -->
+    <td align="center">
+      <img src="https://cdn.discordapp.com/attachments/1276470820692295691/1277453175531507754/7ef8a1ceece149ab.jpg?ex=66cd387a&is=66cbe6fa&hm=5017756409f22046e51485c9ad9a9256ab9a8b2eb2cb4208d983c6ff77408b93&" alt="이예린 프로필" width="100">
+      <br>
+      <strong>이예린</strong>
+      <br><strong>Project Assistant</strong>
+      <br>ISFJ
+      <br>lyerin0113@naver.com
+      <br><a href="https://github.com/2yerin">GitHub</a>
+    </td>
+    <!-- 오정호 -->
+    <td align="center">
+      <img src="https://cdn.discordapp.com/attachments/1276470435701325876/1277570663472693309/8pby83ko.png?ex=66ce4ea6&is=66ccfd26&hm=dc884a8fb005f1e37e06d79dafaaec852f24d2673440855d1ff5372c2974e57b&" alt="오정호 프로필" width="100">
+      <br>
+      <strong>오정호</strong>
+      <br><strong>Project Assistant</strong>
+      <br>INFP
+      <br>woolen_h@kakao.com
+      <br><a href="https://github.com">GitHub</a>
+    </td>
+  </tr>
 </table>
+
 <hr />
 
 ### 🎥 프로젝트 기능 소개 🎥
