@@ -64,9 +64,9 @@
       <br>
       <strong>오정호</strong>
       <br><strong>Project Assistant</strong>
-      <br>INFP
-      <br>woolen_h@kakao.com
-      <br><a href="https://github.com">GitHub</a>
+      <br>ESFJ
+      <br>dhwjdgh1122@naver.com
+      <br><a href="https://github.com/dhwjdgh1122">GitHub</a>
     </td>
   </tr>
 </table>
