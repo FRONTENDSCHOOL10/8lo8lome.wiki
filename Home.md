@@ -30,7 +30,7 @@
   <tr>
     <!-- 최다경 -->
     <td align="center">
-      <img src="https://i.namu.wiki/i/zf8Hcjf3FTn1jMpWETutvZosc_7_LThW11s1ErhwTaEaAoVVgfmhX7BGzjR0hFQ3f-P2OKjH_J1fw04C_jOHuD3Yp4OYN9FA8fWUaZvNR1uNc6-gF9hfUiM79I2RNv0uAwNAmVgMB8r9i8LNa3CCrA.webp" alt="최다경 프로필" width="100">
+      <img src="https://cdn.discordapp.com/attachments/1276470820692295691/1277781040999436348/9k.png?ex=66ce69d4&is=66cd1854&hm=dfc6d924e59491de29a509e86db0eaaf28ae55f6a6c5dc7260553bccd98fc683&" alt="최다경 프로필" width="100">
       <br>
       <strong>최다경</strong>
       <br><strong>Project Leader</strong>
