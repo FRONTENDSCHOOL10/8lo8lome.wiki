@@ -4,7 +4,7 @@
 <h1>📌 Pages</h1>
 <ul>
 <li><a href="https://www.notion.so/8-df2fbcb14eb94d7a9ab0fd0bd1da1d57">🚨 Notion</a></li>
-<li><a href="">💬 PPT</a></li>
+<li><a href="https://docs.google.com/presentation/d/1J_yIZDvNRPDyB4Kb9HEr3j-I9iyRHNayM7Syh3RAUE8/edit#slide=id.g2242b9a0d67_7_56">💬 PPT</a></li>
 <li><a href="">💻 Deployment Address</a></li>
 </ul>
 
