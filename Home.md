@@ -7,13 +7,13 @@
 <tr><th style="text-align: center;">프로젝트 개요</th></tr>
 <tr><td>
 
-- 앱으로 가격 정보를 쉽게 확인하고, 집 근처 헬스장과 트레이너 정보를 제공하는 서비스.
+- 앱으로 가격 정보를 쉽게 확인하고, 집 근처 헬스장과 트레이너 정보를 제공하는 서비스입니다.
 
 </td></tr>
 <tr><th style="text-align: center;">프로젝트 목표</th></tr>
 <tr><td>
 
-- HTML, CSS Tailwind, JavaScript, React 등의 기술을 활용하여 웹 접근성을 고려하여 완성도 있는 앱을 구.
+- HTML, CSS Tailwind, JavaScript, React 등의 기술을 활용하여 웹 접근성을 고려하여 완성도 있는 앱을 구현합니다.
 - Pocketbase 연동: 데이터베이스를 통해 CRUD에 대한 심화 학습을 진행합니다.
 - 협업 및 버전 관리: Git을 활용한 버전 관리와 협업 툴을 통해 팀 프로젝트를 진행합니다.
 
