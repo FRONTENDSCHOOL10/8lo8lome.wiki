@@ -87,7 +87,7 @@
 
 </td></tr>
 <tr><th style="text-align: center;">상세 기능</th></tr>
-<tr><th style="text-align: center;">헤더(header)</th></tr>
+<tr><th style="text-align: center;">사용자 관리(header)</th></tr>
 <tr><td>
 
 - 웹 접근성을 고려하여 키보드와 마우스 모두 다 접근 가능
@@ -97,7 +97,7 @@
 - 장바구니에 제품이 추가됐을 때 장바구니에 숫자 카운트
 
 </td></tr>
-<tr><th style="text-align: center;">푸터(Footer)</tr></th>
+<tr><th style="text-align: center;">헬스장 탐색 및 정보(Footer)</tr></th>
 <tr><td>
 
 - 웹 접근성을 고려하여 키보드와 마우스 모두 다 접근 가능
@@ -114,14 +114,14 @@
 - 장바구니 함수 재사용 용이하게 리팩토링
 
 </td></tr>
-<tr><th style="text-align: center;">마이페이지(My Page)</th></tr>
+<tr><th style="text-align: center;">결제 및 이용권 관리(My Page)</th></tr>
 <tr><td>
 
 - 회원 탈퇴를 하게 되면 pb에 delete 요청을 통하여 회원 데이터를 삭제시킴
 - 로그인 상태에만 보이는 마이페이지에 자신의 정보들이 동적으로 렌더링
 
 </td></tr>
-<tr><th style="text-align: center;">회원가입(Register)</th></tr>
+<tr><th style="text-align: center;">채팅기능(Register)</th></tr>
 <tr><td>
 
 - 키보드로 tap 했을 시 모든 요소에 접근 가능
@@ -133,7 +133,7 @@
 - 가입 완료 시 로그인으로 리디렉션
 
 </td></tr>
-<tr><th style="text-align: center;">로그인(Login)</th></tr>
+<tr><th style="text-align: center;">리뷰 관리(Login)</th></tr>
 <tr><td>
 
 - 키보드로 tap 했을 시 모든 요소에 접근할 수 있도록 보임
@@ -141,7 +141,7 @@
 - 로그인 성공 시 alert창으로 성공 표시 후 메인 페이지로 이동
 
 </td></tr>
-<tr><th style="text-align: center;">제품 리스트(Product List)</th></tr>
+<tr><th style="text-align: center;">찜 기능(Product List)</th></tr>
 <tr><td>
 
 - 신상품/ 베스트/알뜰쇼핑/특가혜택을 눌렀을 시 각각의 요소에 맞게 상품 리스트 제목 변경 보임
@@ -152,7 +152,7 @@
 - 그 다음 페이지도 같이 동작하는 것을 보임
 
 </td></tr>
-<tr><th style="text-align: center;">장바구니 추가 모달(Add Cart Modal)</th></tr>
+<tr><th style="text-align: center;">설정 및 기타(Add Cart Modal)</th></tr>
 <tr><td>
 
 - 취소 버튼을 누르면 모달창이 사라지는 것을 보임
