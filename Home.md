@@ -1,7 +1,7 @@
 
 <div align="center">
 
-### 🎩 프로젝트 소개 🎩
+### 🎩 파이널 프로젝트 소개 🎩
 
 <table style="width: 600px;">
 <tr><th style="text-align: center;">프로젝트 개요</th></tr>
