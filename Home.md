@@ -7,7 +7,7 @@
 <tr><th style="text-align: center;">프로젝트 개요</th></tr>
 <tr><td>
 
-- 온라인 쇼핑몰 '마켓칼리'의 웹페이지를 클론 코딩합니다.
+- 앱으로 가격 정보를 쉽게 확인하고, 집 근처 헬스장과 트레이너 정보를 제공하는 서비스.
 
 </td></tr>
 <tr><th style="text-align: center;">프로젝트 목표</th></tr>
