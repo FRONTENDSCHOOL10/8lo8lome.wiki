@@ -85,11 +85,12 @@
 - 💁 마이페이지 정보 제공
 - 💬 채팅방 목록, 삭제, 1대1 채팅 및 평균 응답시간 표시
 - 📝 리뷰 작성 및 수정 기능
-
+- ⭐ 찜 목록 헬스장 리스트, 삭제, 정보 표시 기능
+  
 
 </td></tr>
 <tr><th style="text-align: center;">상세 기능</th></tr>
-<tr><th style="text-align: center;">사용자 관리()</th></tr>
+<tr><th style="text-align: center;">사용자 관리(Login)</th></tr>
 <tr><td>
 
 - 로그인 : 이메일과 비밀번호를 통해 로그인 기능 제공
@@ -125,7 +126,7 @@
 - 결제 내역 : 결제 정보 관리 - 회원이 결제한 내역과 카드 저오를 안전하게 저장
 
 </td></tr>
-<tr><th style="text-align: center;">채팅기능()</th></tr>
+<tr><th style="text-align: center;">채팅기능(Chat)</th></tr>
 <tr><td>
 
 - 채팅방 관리 : 채팅방 목록 - 사용자가 채팅한 헬스장들의 목록을 최신순으로 표시, 사진, 헬스장이름, 마지막 대화 시간 표시
@@ -153,7 +154,7 @@
 
 
 </td></tr>
-<tr><th style="text-align: center;">설정 및 기타(Add Cart Modal)</th></tr>
+<tr><th style="text-align: center;">설정 및 기타(Add)</th></tr>
 <tr><td>
 
 - 디스플레이 모드 : 다크모드/라이트모드 설정 - 사용자의 취향에 따라 앱의 테마를 변경할 수 있는 기능 제공
