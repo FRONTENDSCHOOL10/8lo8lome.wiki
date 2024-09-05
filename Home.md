@@ -13,7 +13,7 @@
 <tr><th style="text-align: center;">프로젝트 목표</th></tr>
 <tr><td>
 
-- HTML, SCSS, Vanilla JavaScript 등의 기술을 활용하여 실제 상용화된 웹페이지를 재현합니다.
+- HTML, CSS Tailwind, JavaScript, React 등의 기술을 활용하여 웹 접근성을 고려하여 완성도 있는 앱을 구.
 - Pocketbase 연동: 데이터베이스를 통해 CRUD에 대한 심화 학습을 진행합니다.
 - 협업 및 버전 관리: Git을 활용한 버전 관리와 협업 툴을 통해 팀 프로젝트를 진행합니다.
 
