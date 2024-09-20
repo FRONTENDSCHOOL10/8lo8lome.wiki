@@ -30,7 +30,7 @@
   <tr>
     <!-- 최다경 -->
     <td align="center">
-      <img src="https://cdn.discordapp.com/attachments/1276470820692295691/1277781040999436348/9k.png?ex=66ce69d4&is=66cd1854&hm=dfc6d924e59491de29a509e86db0eaaf28ae55f6a6c5dc7260553bccd98fc683&" alt="최다경 프로필" width="100">
+      <img src="https://cdn.discordapp.com/attachments/1075772640503017525/1286556340340396032/e31ee06989eb60bb.png?ex=66ee5676&is=66ed04f6&hm=cd960622f672d08f9c3d60970caf9279ab53ffca695e2022f2f9fd3dc2382741&" alt="최다경 프로필" width="100">
       <br>
       <strong>최다경</strong>
       <br><strong>Project Leader</strong>
