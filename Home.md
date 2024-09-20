@@ -40,7 +40,7 @@
     </td>
     <!-- 이희재 -->
     <td align="center">
-      <img src="https://i.namu.wiki/i/zf8Hcjf3FTn1jMpWETutvZosc_7_LThW11s1ErhwTaEaAoVVgfmhX7BGzjR0hFQ3f-P2OKjH_J1fw04C_jOHuD3Yp4OYN9FA8fWUaZvNR1uNc6-gF9hfUiM79I2RNv0uAwNAmVgMB8r9i8LNa3CCrA.webp" alt="이희재 프로필" width="100">
+      <img src="https://cdn.discordapp.com/attachments/1075772640503017525/1286557193331675147/ce9d978481833d0b.png?ex=66ee5741&is=66ed05c1&hm=51d5989986025610cba7a3b4989c1cf06ae3736a91880c6e0c90d6182587d401&" alt="이희재 프로필" width="100">
       <br>
       <strong>이희재</strong>
       <br><strong>Scrum Master</strong>
