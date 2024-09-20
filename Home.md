@@ -50,7 +50,7 @@
     </td>
     <!-- 이예린 -->
     <td align="center">
-      <img src="https://cdn.discordapp.com/attachments/1276470820692295691/1277453175531507754/7ef8a1ceece149ab.png?ex=66cd387a&is=66cbe6fa&hm=5017756409f22046e51485c9ad9a9256ab9a8b2eb2cb4208d983c6ff77408b93&" alt="이예린 프로필" width="100">
+      <img src="https://cdn.discordapp.com/attachments/1075772640503017525/1286555944821461023/c883ad9794756716.png?ex=66ee5618&is=66ed0498&hm=51addff5ec7e36ca23f416186cd91191d4edcd72eef82cca319f47bfdac9b123&" alt="이예린 프로필" width="100">
       <br>
       <strong>이예린</strong>
       <br><strong>Project Assistant</strong>
