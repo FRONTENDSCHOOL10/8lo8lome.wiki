@@ -60,7 +60,7 @@
     </td>
     <!-- 오정호 -->
     <td align="center">
-      <img src="https://cdn.discordapp.com/attachments/1276470435701325876/1277570663472693309/8pby83ko.png?ex=66ce4ea6&is=66ccfd26&hm=dc884a8fb005f1e37e06d79dafaaec852f24d2673440855d1ff5372c2974e57b&" alt="오정호 프로필" width="100">
+      <img src="https://cdn.discordapp.com/attachments/1075772640503017525/1286557528808755252/2024-09-20_142002.png?ex=66ee5791&is=66ed0611&hm=1e3a3b473d66090449d51c2ba1f76f98b5da59c3424abab4bf90588b0eea505b&" alt="오정호 프로필" width="100">
       <br>
       <strong>오정호</strong>
       <br><strong>Project Assistant</strong>
