@@ -34,7 +34,7 @@
       <br>
       <strong>최다경</strong>
       <br><strong>Project Leader</strong>
-      <br>ISTJ
+      <br>ENTP
       <br>dhemd1111@gmail.com
       <br><a href="https://github.com/daggi-01">GitHub</a>
     </td>
