@@ -54,7 +54,7 @@
       <br>
       <strong>이예린</strong>
       <br><strong>Project Assistant</strong>
-      <br>ISFJ
+      <br>INFJ
       <br>lyerin0113@naver.com
       <br><a href="https://github.com/2yerin">GitHub</a>
     </td>
